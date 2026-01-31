@@ -1,13 +1,8 @@
 <div align="center">
 
 # Hey, I'm Aryaman 👋
-
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=500&lines=CS+%40+Purdue+University;Full-Stack+Developer;4K%2B+YouTube+Subscribers;1M%2B+YouTube+Views)](https://git.io/typing-svg)
-
-
 </div>
-
----
 
 ## 🚀 About Me
 
@@ -17,19 +12,6 @@ Software engineer building full-stack applications, Discord bots, and developer 
 - 🎥 Creating programming tutorials on [YouTube](https://www.youtube.com/glowstik)
 - 💡 Currently working on **Collaborate** - a real-time collaboration workspace
 - 🌱 Learning distributed systems and AI/ML integration
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=apat7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1&icon_color=6366F1" alt="GitHub Stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=apat7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6366F1" alt="Top Languages" height="170"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=apat7&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=6366F1&currStreakLabel=6366F1" alt="GitHub Streak"/>
-</div>
 
 ---
 
